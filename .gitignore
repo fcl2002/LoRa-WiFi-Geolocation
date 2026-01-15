@@ -1,0 +1,9 @@
+.env
+projet-iot
+paris_db_2022.csv
+paris_access_points.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
